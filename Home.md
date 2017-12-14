@@ -1,5 +1,5 @@
 # Welcome to the InformationVisualization wiki!
-The project would like to provide the information of Business Cycle and its impact.
+The wiki is for Information Visualization project which would like to provide the information of Business Cycle and its impact.
 
 # Purpose
 To present the phenomenon of business cycle to individual and improve their awareness of investment risks.
